@@ -50,9 +50,11 @@
 1. **원문 기반 간결 작성 (늘어쓰기 금지)**
    - `tools/templates/writeup-template.md`의 섹션은 **원문 내용에 맞게 선택적으로 사용**합니다.
    - 짧은 문제를 억지로 길게 늘리지 않고, 원문에 있는 핵심만 명확히 정리합니다.
-2. **Flag 절대 노출 금지 (텍스트 + 이미지 모두 확인)**
-   - 본문에서는 `DH{REDACTED}` 또는 `DH{...}`로 마스킹합니다.
-   - `validate_post.py`는 **이미지 내부 텍스트를 읽지 못하므로**, `Flag` 섹션 등 플래그가 찍힌 스크린샷은 **반드시 직접 확인 후 제외하거나 크롭/블러 처리**합니다.
+2. **Flag 호버 블러 처리 (텍스트 + 이미지 모두 지원)**
+   - Flag는 공개하되, 스포일러 방지를 위해 **반드시 `.flag-spoiler` 클래스를 적용**해 마우스를 올렸을 때만 보이게 합니다.
+   - 텍스트/인라인 코드: `` `DH{...}`{: .flag-spoiler } `` 또는 `<span class="flag-spoiler">DH{...}</span>`
+   - 이미지: `![Flag](/assets/img/posts/<slug>/flag.png){: .flag-spoiler }`
+   - `validate_post.py`가 `.flag-spoiler` 없이 노출된 생(raw) Flag 문자열을 자동 차단합니다. (단, 이미지 내부의 Flag는 `.flag-spoiler` 적용 여부를 직접 확인하세요.)
 3. **코드는 마크다운 코드 블록으로 작성**
    - `file`, `checksec`, 디컴파일 코드(`c`), 익스플로잇(`python`)은 가능하면 코드 블록으로 작성해 복사·검색이 가능하게 합니다.
    - 이미지는 실행 결과, 메모리 구조, Ghidra/IDA 그래프 등 시각 자료가 필요한 경우에만 선별합니다.
@@ -70,7 +72,7 @@
      python tools/hwpx_to_post.py "<hwpx_path>" --slug "<slug>" --category "System Hacking" --tags "dreamhack,system-hacking"
      ```
    - `.pdf`: 텍스트/이미지를 추출해 `_drafts/YYYY-MM-DD-<slug>.md`와 `assets/img/posts/<slug>/`로 동일하게 정리합니다.
-2. **초안 정리**: 원문에 맞춰 불필요한 표지/장식을 제거하고, 플래그 이미지 여부 확인.
+2. **초안 정리**: 원문에 맞춰 불필요한 표지/장식을 제거하고, Flag 텍스트·이미지에 `.flag-spoiler` 적용 확인.
 3. **사전 검증**:
    ```powershell
    python tools/validate_post.py "_posts/YYYY-MM-DD-<slug>.md"

@@ -38,4 +38,11 @@ from pwn import *
 
 ## 4. 실행 결과 (선택)
 
-실행 결과 화면 또는 출력 (실제 Flag는 `DH{REDACTED}` 마스킹 필수, Flag가 찍힌 스크린샷 첨부 금지).
+실행 결과 화면 또는 출력 (Flag는 `.flag-spoiler`로 호버 블러 처리 필수).
+
+```text
+$ cat flag
+```
+`DH{...}`{: .flag-spoiler }
+
+![Flag](/assets/img/posts/<slug>/flag.png){: .flag-spoiler }

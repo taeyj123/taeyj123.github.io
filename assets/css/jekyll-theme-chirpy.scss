@@ -1,0 +1,22 @@
+---
+---
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* Flag spoiler blur: hidden by default, revealed on hover/focus */
+.flag-spoiler {
+  filter: blur(8px);
+  transition: filter 0.2s ease;
+  cursor: pointer;
+}
+
+.flag-spoiler:hover,
+.flag-spoiler:focus,
+.flag-spoiler:focus-within {
+  filter: blur(0);
+}

@@ -48,10 +48,15 @@ def validate_post(post_path: Path, repo_root: Path) -> tuple[list[str], list[str
 
     body = "\n".join(lines[end_idx + 1 :])
 
-    # Check for unmasked flags
-    for pat in FLAG_PATTERNS:
-        for match in pat.finditer(body):
-            errors.append(f"Possible unmasked flag detected: {match.group(0)}")
+    # Check for unmasked flags (allowed if masked or wrapped with .flag-spoiler)
+    for line_no, line in enumerate(body.splitlines(), start=1):
+        if "flag-spoiler" in line:
+            continue
+        for pat in FLAG_PATTERNS:
+            for match in pat.finditer(line):
+                errors.append(
+                    f"Line {line_no}: Unprotected flag detected (wrap with .flag-spoiler): {match.group(0)}"
+                )
 
     # Check TODO markers
     if "TODO:" in body:
