@@ -1,7 +1,7 @@
 ---
 title: "[Y-CERT 스터디] XSS 공격 흐름과 방어 방법"
 date: 2026-12-04 21:15:00 +0900
-categories: [스터디, Y-CERT]
+categories: [기술문서, Web Hacking]
 tags: [study, y-cert, web-hacking, xss, csp]
 toc: true
 ---

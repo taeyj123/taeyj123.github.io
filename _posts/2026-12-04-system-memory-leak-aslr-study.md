@@ -1,7 +1,7 @@
 ---
 title: "[Y-CERT 스터디] ASLR과 메모리 릭 — 한 쌍으로 보기"
 date: 2026-12-04 21:14:00 +0900
-categories: [스터디, Y-CERT]
+categories: [기술문서, System Hacking]
 tags: [study, y-cert, system-hacking, aslr, memory-leak]
 toc: true
 ---

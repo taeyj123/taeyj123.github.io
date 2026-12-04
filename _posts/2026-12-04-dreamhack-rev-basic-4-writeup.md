@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] rev-basic-4 Write-Up"
 date: 2026-12-04 21:08:00 +0900
-categories: [CTF/Wargame, Reversing]
+categories: [CTF / Wargame, Reversing]
 tags: [dreamhack, reversing, ida, bitwise, writeup]
 toc: true
 ---

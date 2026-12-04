@@ -1,7 +1,7 @@
 ---
 title: "[Y-CERT 스터디] ESP핵으로 이해하는 프로세스 메모리 접근과 권한"
 date: 2026-12-04 21:13:00 +0900
-categories: [스터디, Y-CERT]
+categories: [기술문서, System Hacking]
 tags: [study, y-cert, system-hacking, memory, aslr]
 toc: true
 ---

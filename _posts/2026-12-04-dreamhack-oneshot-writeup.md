@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] oneshot Write-Up"
 date: 2026-12-04 21:09:39 +0900
-categories: [CTF/Wargame, System Hacking]
+categories: [CTF / Wargame, System Hacking]
 tags: [dreamhack, system-hacking, writeup]
 toc: true
 ---

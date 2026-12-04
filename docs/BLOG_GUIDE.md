@@ -30,13 +30,18 @@
 ## 3. 카테고리 및 태그 표준
 
 ### 카테고리 (`categories`: 최대 2단계)
+- 부회장 블로그의 분류처럼 **상위 분야 → 주제** 순서로 지정합니다.
 - **CTF / Wargame Write-Up**:
-  - `[CTF/Wargame, System Hacking]`
-  - `[CTF/Wargame, Web Hacking]`
-  - `[CTF/Wargame, Reversing]`
-  - `[CTF/Wargame, Crypto]`
-- **기타 분야** (기존 포스트와 일치):
-  - `[개발]` / `[버그바운티]` / `[공모전/자격증]` / `[논문/학회]` / `[블로그/기술문서]`
+  - `[CTF / Wargame, System Hacking]`
+  - `[CTF / Wargame, Web Hacking]`
+  - `[CTF / Wargame, Reversing]`
+  - `[CTF / Wargame, Crypto]`
+- **발표 자료·기술 정리**:
+  - `[기술문서, System Hacking]`
+  - `[기술문서, Web Hacking]`
+  - `[기술문서, Reversing]`
+  - 필요하면 주제에 맞는 하위 카테고리를 추가합니다 (예: `Cloud Computing`, `Linux`).
+- **그 외 분야**는 사이트에서 쓰는 상위 이름을 유지합니다: `[BugBounty]`, `[개발]`, `[공모전 / 자격증]`, `[논문 / 컨퍼런스]`, `[진로]`.
 
 ### 태그 (`tags`: 소문자 영문 케밥케이스 권장)
 - 플랫폼: `dreamhack`, `ctf`, `wargame`

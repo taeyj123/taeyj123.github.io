@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] xss-2 Write-Up"
 date: 2026-12-04 21:16:00 +0900
-categories: [CTF/Wargame, Web Hacking]
+categories: [CTF / Wargame, Web Hacking]
 tags: [dreamhack, web-hacking, xss, dom-xss, study, writeup]
 toc: true
 ---

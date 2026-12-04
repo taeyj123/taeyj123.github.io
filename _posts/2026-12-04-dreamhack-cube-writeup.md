@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] cube Write-Up"
 date: 2026-12-04 20:35:00 +0900
-categories: [CTF/Wargame, System Hacking]
+categories: [CTF / Wargame, System Hacking]
 tags: [dreamhack, system-hacking, chroot, shellcode, writeup]
 toc: true
 ---

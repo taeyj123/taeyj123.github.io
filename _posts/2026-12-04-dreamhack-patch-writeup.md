@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] patch Write-Up"
 date: 2026-12-04 21:09:00 +0900
-categories: [CTF/Wargame, Reversing]
+categories: [CTF / Wargame, Reversing]
 tags: [dreamhack, reversing, ida, patching, writeup]
 toc: true
 ---

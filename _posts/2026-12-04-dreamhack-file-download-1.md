@@ -1,7 +1,7 @@
 ---
 title: "[Dreamhack] file-download-1 Write-Up"
 date: 2026-12-04 21:07:13 +0900
-categories: [CTF/Wargame, Web Hacking]
+categories: [CTF / Wargame, Web Hacking]
 tags: [dreamhack, web-hacking, writeup]
 toc: true
 ---
