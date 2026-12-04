@@ -44,6 +44,4 @@ Dreamhack `rev_basic_4`의 `chall4.exe`를 살펴보며 파일 패치의 원리�
 
 ## 원본 발표자료
 
-[PDF 다운로드](/assets/files/study/reversing-patch-study.pdf)
-
 <iframe src="/assets/files/study/reversing-patch-study.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="리버싱의 꽃, 패치 발표 자료"></iframe>
