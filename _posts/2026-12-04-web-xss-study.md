@@ -44,6 +44,4 @@ HTML이 아닌 텍스트를 넣을 때는 `innerHTML`보다 `textContent` 같은
 
 ## 원본 발표자료
 
-[PDF 다운로드](/assets/files/study/web-xss-study.pdf)
-
 <iframe src="/assets/files/study/web-xss-study.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="XSS 공격 흐름과 방어 방법 발표 자료"></iframe>
