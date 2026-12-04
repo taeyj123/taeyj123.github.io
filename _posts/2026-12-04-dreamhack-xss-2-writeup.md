@@ -52,6 +52,4 @@ document.getElementById('vuln').innerHTML = x.get('param');
 
 ## 4. 원본 발표자료
 
-[PDF 다운로드](/assets/files/study/dreamhack-xss-2-writeup.pdf)
-
 <iframe src="/assets/files/study/dreamhack-xss-2-writeup.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="Dreamhack xss-2 Write-Up 발표 자료"></iframe>
