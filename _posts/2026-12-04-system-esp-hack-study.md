@@ -41,6 +41,4 @@ ESP핵은 게임 화면에 벽 너머 적의 위치를 표시하는 치트입니
 
 ## 원본 발표자료
 
-[PDF 다운로드](/assets/files/study/system-esp-hack-study.pdf)
-
 <iframe src="/assets/files/study/system-esp-hack-study.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="ESP핵으로 이해하는 프로세스 메모리 접근과 권한"></iframe>
