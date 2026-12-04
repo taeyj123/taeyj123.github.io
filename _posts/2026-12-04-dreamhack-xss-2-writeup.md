@@ -6,7 +6,7 @@ tags: [dreamhack, web-hacking, xss, dom-xss, study, writeup]
 toc: true
 ---
 
-> Y-CERT 기초스터디 발표 자료로 작성한 Dreamhack `xss-2` 풀이입니다. 서버가 아닌 `vuln.html`의 `innerHTML`에서 발생하는 DOM-based XSS를 이벤트 핸들러(`onerror` / `onload`)로 우회하는 과정을 정리했습니다.
+Dreamhack `xss-2`에서 `vuln.html`의 `innerHTML`로 발생하는 DOM-based XSS를 분석합니다. `<script>` 삽입이 실행되지 않는 이유를 확인하고, 이벤트 핸들러(`onerror` / `onload`)를 이용한 풀이 흐름을 정리했습니다.
 
 ## 1. 문제 정보
 
@@ -50,6 +50,8 @@ document.getElementById('vuln').innerHTML = x.get('param');
 
 ---
 
-## 4. 발표 자료 보기
+## 4. 원본 발표자료
+
+[PDF 다운로드](/assets/files/study/dreamhack-xss-2-writeup.pdf)
 
 <iframe src="/assets/files/study/dreamhack-xss-2-writeup.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="Dreamhack xss-2 Write-Up 발표 자료"></iframe>
