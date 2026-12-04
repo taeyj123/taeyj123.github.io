@@ -39,9 +39,8 @@ from pwn import *
 
 실행 결과 화면 또는 출력 (Flag는 `.flag-spoiler`로 호버 블러 처리 필수).
 
-```text
-$ cat flag
-```
+### Flag (마우스를 올리면 확인 가능)
+
 `DH{...}`{: .flag-spoiler }
 
 ![Flag](/assets/img/posts/<slug>/flag.png){: .flag-spoiler }

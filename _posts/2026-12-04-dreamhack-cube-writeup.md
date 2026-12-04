@@ -112,6 +112,6 @@ p.interactive()
 
 ![flag 파일 위치 확인](/assets/img/posts/dreamhack-cube-writeup/image7.png)
 
-### Flag
+### Flag (마우스를 올리면 확인 가능)
 
 ![획득한 Flag](/assets/img/posts/dreamhack-cube-writeup/image8.png){: .flag-spoiler }

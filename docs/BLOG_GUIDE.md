@@ -54,6 +54,7 @@
    - Flag는 공개하되, 스포일러 방지를 위해 **반드시 `.flag-spoiler` 클래스를 적용**해 마우스를 올렸을 때만 보이게 합니다.
    - 텍스트/인라인 코드: `` `DH{...}`{: .flag-spoiler } `` 또는 `<span class="flag-spoiler">DH{...}</span>`
    - 이미지: `![Flag](/assets/img/posts/<slug>/flag.png){: .flag-spoiler }`
+   - 방문자가 깨진 이미지로 오해하지 않도록 제목에 `### Flag (마우스를 올리면 확인 가능)`처럼 짧은 안내를 함께 적습니다.
    - `validate_post.py`가 `.flag-spoiler` 없이 노출된 생(raw) Flag 문자열을 자동 차단합니다. (단, 이미지 내부의 Flag는 `.flag-spoiler` 적용 여부를 직접 확인하세요.)
 3. **코드는 마크다운 코드 블록으로 작성**
    - `file`, `checksec`, 디컴파일 코드(`c`), 익스플로잇(`python`)은 가능하면 코드 블록으로 작성해 복사·검색이 가능하게 합니다.
