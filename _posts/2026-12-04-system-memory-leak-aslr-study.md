@@ -42,6 +42,4 @@ ASLR은 주소를 미리 알기 어렵게 만들지만, 메모리 릭으로 실�
 
 ## 원본 발표자료
 
-[PDF 다운로드](/assets/files/study/system-memory-leak-aslr-study.pdf)
-
 <iframe src="/assets/files/study/system-memory-leak-aslr-study.pdf#toolbar=0" width="100%" height="620" style="border: 1px solid var(--border-color); border-radius: 8px;" title="ASLR과 메모리 릭 발표 자료"></iframe>
