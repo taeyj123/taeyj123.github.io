@@ -1,7 +1,7 @@
 ---
 title: "리버싱의 꽃, 패치"
 date: 2026-12-04 21:12:00 +0900
-categories: [기술문서, Reversing]
+categories: [기술문서, 리버싱]
 tags: [study, y-cert, reversing, patching, ida]
 toc: true
 ---

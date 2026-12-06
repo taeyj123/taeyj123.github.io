@@ -1,7 +1,7 @@
 ---
 title: "XSS 공격 흐름과 방어 방법"
 date: 2026-12-04 21:15:00 +0900
-categories: [기술문서, Web Hacking]
+categories: [기술문서, 웹 보안]
 tags: [study, y-cert, web-hacking, xss, csp]
 toc: true
 ---

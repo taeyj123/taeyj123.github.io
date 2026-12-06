@@ -1,7 +1,7 @@
 ---
 title: "ESP핵으로 이해하는 프로세스 메모리 접근과 권한"
 date: 2026-12-04 21:13:00 +0900
-categories: [기술문서, System Hacking]
+categories: [기술문서, 시스템 보안]
 tags: [study, y-cert, system-hacking, memory, aslr]
 toc: true
 ---

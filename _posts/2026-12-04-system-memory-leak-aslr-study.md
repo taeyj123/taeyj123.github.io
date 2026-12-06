@@ -1,7 +1,7 @@
 ---
 title: "ASLR과 메모리 릭 — 주소를 숨기고 다시 알아내기"
 date: 2026-12-04 21:14:00 +0900
-categories: [기술문서, System Hacking]
+categories: [기술문서, 시스템 보안]
 tags: [study, y-cert, system-hacking, aslr, memory-leak]
 toc: true
 ---
